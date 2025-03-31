@@ -29,3 +29,12 @@ and interact with the community.
 
 Scanning a claimed card's QR code also allows to access their details like clarifying rules, erata and also
 their current value in the market
+
+<hr/>
+
+**Copyright © 2025 Shaarigan - Schroedinger Entertainment**
+The Archen Tactical Card Game System and accompanying material is licensed under the
+terms and conditions of the Creative Commons Attribution 4.0 International Public License
+(CC BY 4.0). This license requires that reusers give credit to the creator. It allows reusers to
+distribute, remix, adapt, and build upon the material in any medium or format, even for
+commercial purposes
